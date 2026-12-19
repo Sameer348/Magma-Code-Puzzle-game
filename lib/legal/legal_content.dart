@@ -3,9 +3,9 @@
 
 const legalEffectiveDate = '19 December 2026';
 
-/// Where users can reach the developer. Change before publishing if needed.
+/// Where users can reach the developer.
 const legalContact =
-    'Use the developer contact email shown on the Magma Core page in Google Play or the App Store.';
+    'Questions about this policy or the app? Email us at jaanuzair18@gmail.com.';
 
 class LegalSection {
   const LegalSection(this.heading, this.paragraphs);
