@@ -10,7 +10,8 @@ The images and PDFs listed below are in this folder.
 | | |
 |---|---|
 | App name | Magma Core – Shape the Earth's Core |
-| Bundle ID / package | `com.libaasmahal.magmacore` |
+| Android package | `com.magmapuzzle.lavaflow.coregame` |
+| iOS bundle ID | `com.libaasmahal.magmacore` |
 | Version | 1.0.0 (build 1) |
 | Price | Free. No ads, no in-app purchases |
 | Data collected | None. Fully offline, no internet permission |

@@ -5,7 +5,7 @@ analytics, no network, no in-app purchases.
 
 | | Android | iOS |
 |---|---|---|
-| ID | `com.libaasmahal.magmacore` | `com.libaasmahal.magmacore` |
+| ID | `com.magmapuzzle.lavaflow.coregame` | `com.libaasmahal.magmacore` |
 | Version | `version:` in `pubspec.yaml` (1.0.0+1) | same |
 | Target / min | targetSdk 36, minSdk 24 | iOS 15.0+ |
 | Orientation | portrait | portrait (iPad: full screen) |

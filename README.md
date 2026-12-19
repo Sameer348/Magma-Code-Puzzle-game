@@ -41,7 +41,7 @@ Release steps and the submission checklist: [RELEASE.md](RELEASE.md).
 | Rating | Everyone / PEGI 3 | 4+ |
 | Data | No data collected or shared | Data Not Collected |
 | Price | Free, no ads, no in-app purchases | Free, no ads, no in-app purchases |
-| Package / Bundle ID | `com.libaasmahal.magmacore` | `com.libaasmahal.magmacore` |
+| Package / Bundle ID | `com.magmapuzzle.lavaflow.coregame` | `com.libaasmahal.magmacore` |
 
 **Short description:** Guide flowing magma through rock, ice and crystal caves to wake the Earth's core
 

@@ -24,7 +24,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.libaasmahal.magmacore"
+        applicationId = "com.magmapuzzle.lavaflow.coregame"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         // versionCode / versionName come from `version:` in pubspec.yaml.

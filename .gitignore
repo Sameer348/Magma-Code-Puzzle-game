@@ -54,3 +54,4 @@ key.properties
 user_prefs_backup.plist
 # APK is attached to the GitHub Release instead (too big for git)
 store/android/*.apk
+store/android/*.aab
