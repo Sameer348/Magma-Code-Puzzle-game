@@ -20,7 +20,7 @@ The images and PDFs listed below are in this folder.
 | Terms of Service | `legal/terms_of_service.pdf` (also in the app: Settings › Terms of Service) |
 | Availability | All countries **except China mainland** |
 
-**Both stores need a privacy policy URL** (a public web page; a PDF on your computer is not enough). Upload `legal/privacy_policy.html` to any host, for example GitHub Pages, and paste the link. Contact email in the policy and app: jaanuzair18@gmail.com. Use the same address as the store support email.
+**Both stores need a privacy policy URL** (a public web page; a PDF on your computer is not enough). Upload `legal/privacy_policy.html` to any host, for example GitHub Pages, and paste the link. Contact email in the policy and app: jaanzunair18@gmail.com. Use the same address as the store support email.
 
 ---
 
@@ -74,7 +74,7 @@ Shape the Earth's core – one swipe at a time.
 
 **Category:** Game › Puzzle
 **Tags (pick up to 5):** Puzzle, Brain games, Logic, Casual, Offline
-**Contact email:** jaanuzair18@gmail.com
+**Contact email:** jaanzunair18@gmail.com
 **Privacy policy URL:** hosted `privacy_policy.html` link
 
 **Graphics**

@@ -5,7 +5,7 @@ const legalEffectiveDate = '19 December 2026';
 
 /// Where users can reach the developer.
 const legalContact =
-    'Questions about this policy or the app? Email us at jaanuzair18@gmail.com.';
+    'Questions about this policy or the app? Email us at jaanzunair18@gmail.com.';
 
 class LegalSection {
   const LegalSection(this.heading, this.paragraphs);
